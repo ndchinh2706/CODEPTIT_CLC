@@ -1,0 +1,11 @@
+import java.util.*;
+public class Main{
+	public static void main(String[] args){
+		Scanner sc=new Scanner(System.in);
+		String s=sc.next();
+		HashSet<Character> h=new HashSet<Character>();
+		for(int i=0;i<s.length();i++)
+			h.add(s.charAt(i));
+		System.out.println(h.size());
+	}
+}
